@@ -2,8 +2,7 @@
 
 > A full-stack-style web app for team collaboration, task tracking, and project management with role-based access control.
 
-🔗 **Live Demo:** [your-netlify-url.netlify.app](#) *(replace after deployment)*
-📁 **GitHub Repo:** [github.com/your-username/taskforge](#) *(replace after upload)*
+🔗 **Live Demo:** [https://inquisitive-cajeta-d8b4f5.netlify.app/](#) *(replace after deployment)*
 
 ---
 
